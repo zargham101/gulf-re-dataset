@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-23T17:54:13.637Z",
+  "checkedAt": "2026-11-30T18:56:29.133Z",
   "deskResearchedOn": "3 November 2026",
   "targetCount": 53,
   "okCount": 32,
@@ -17,7 +17,7 @@
       "finalUrl": "https://sothebysrealty.ae/",
       "title": "Luxury Real Estate Dubai | Dubai Sotheby’s International Realty",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:41.022Z"
+      "checkedAt": "2026-11-30T18:56:10.893Z"
     },
     {
       "url": "https://www.knightfrank.ae/residential/prime-residential",
@@ -30,7 +30,7 @@
       "finalUrl": "https://www.knightfrank.ae/residential/prime-residential",
       "title": "Buying Property in Dubai - Prime Residential Dubai | Knight Frank UAE",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:41.052Z"
+      "checkedAt": "2026-11-30T18:56:10.919Z"
     },
     {
       "url": "https://www.luxhabitat.ae/",
@@ -43,7 +43,7 @@
       "finalUrl": "https://www.luxhabitat.ae/",
       "title": "Just a moment...",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:41.053Z"
+      "checkedAt": "2026-11-30T18:56:10.920Z"
     },
     {
       "url": "https://www.allsoppandallsopp.com/",
@@ -56,7 +56,7 @@
       "finalUrl": "https://www.allsoppandallsopp.com/",
       "title": "Allsopp &amp; Allsopp: Award-Winning Dubai Real Estate Agency",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:41.054Z"
+      "checkedAt": "2026-11-30T18:56:10.922Z"
     },
     {
       "url": "https://www.bhomes.com/en",
@@ -69,7 +69,7 @@
       "finalUrl": "https://www.bhomes.com/en",
       "title": "Vercel Security Checkpoint",
       "error": "HTTP 429",
-      "checkedAt": "2026-11-23T17:53:42.962Z"
+      "checkedAt": "2026-11-30T18:56:12.860Z"
     },
     {
       "url": "https://www.aldar.com/en",
@@ -82,7 +82,7 @@
       "finalUrl": "https://www.aldar.com/en",
       "title": "Aldar - Explore Our Real Estate Properties in Abu Dhabi",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:42.964Z"
+      "checkedAt": "2026-11-30T18:56:12.861Z"
     },
     {
       "url": "https://www.emaar.com/en",
@@ -95,7 +95,7 @@
       "finalUrl": "https://www.emaar.com/en",
       "title": "Leading Real Estate Property Developer in Dubai, UAE | Emaar Properties",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:42.965Z"
+      "checkedAt": "2026-11-30T18:56:12.862Z"
     },
     {
       "url": "https://dubailand.gov.ae/en/",
@@ -108,7 +108,7 @@
       "finalUrl": "https://dubailand.gov.ae/en/",
       "title": "Dubai Land Department - Home",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:42.966Z"
+      "checkedAt": "2026-11-30T18:56:12.863Z"
     },
     {
       "url": "https://www.bayut.com/",
@@ -121,7 +121,7 @@
       "finalUrl": "https://www.bayut.com/",
       "title": null,
       "error": "HTTP 401",
-      "checkedAt": "2026-11-23T17:53:43.430Z"
+      "checkedAt": "2026-11-30T18:56:14.614Z"
     },
     {
       "url": "https://www.propertyfinder.ae/",
@@ -134,7 +134,7 @@
       "finalUrl": "https://www.propertyfinder.ae/",
       "title": "Property Finder | Buy and Rent Real Estate in UAE",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:43.431Z"
+      "checkedAt": "2026-11-30T18:56:14.616Z"
     },
     {
       "url": "https://www.dubizzle.com/",
@@ -147,7 +147,7 @@
       "finalUrl": "https://www.dubizzle.com/",
       "title": "Pardon Our Interruption",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:43.432Z"
+      "checkedAt": "2026-11-30T18:56:14.617Z"
     },
     {
       "url": "https://www.expatriates.com/",
@@ -160,7 +160,7 @@
       "finalUrl": "https://www.expatriates.com/",
       "title": "Attention Required! | Cloudflare",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:43.433Z"
+      "checkedAt": "2026-11-30T18:56:14.618Z"
     },
     {
       "url": "https://rega.gov.sa/en",
@@ -173,7 +173,7 @@
       "finalUrl": "https://rega.gov.sa/en",
       "title": "The official website of Real Estate General Authority",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:43.828Z"
+      "checkedAt": "2026-11-30T18:56:15.318Z"
     },
     {
       "url": "https://sa.aqar.fm/en",
@@ -186,7 +186,7 @@
       "finalUrl": "https://sa.aqar.fm/en",
       "title": "You have been blocked | تم حظرك",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:43.829Z"
+      "checkedAt": "2026-11-30T18:56:15.319Z"
     },
     {
       "url": "https://www.bayut.sa/",
@@ -199,7 +199,7 @@
       "finalUrl": "https://www.bayut.sa/",
       "title": null,
       "error": "HTTP 401",
-      "checkedAt": "2026-11-23T17:53:43.829Z"
+      "checkedAt": "2026-11-30T18:56:15.320Z"
     },
     {
       "url": "https://www.propertyfinder.sa/",
@@ -212,7 +212,7 @@
       "finalUrl": "https://www.propertyfinder.sa/",
       "title": "بروبرتي فايندر السعودية : شراء ، وإيجار عقارات في جميع أنحاء المملكة | Property Finder SA",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:43.830Z"
+      "checkedAt": "2026-11-30T18:56:15.320Z"
     },
     {
       "url": "https://sakan.co/",
@@ -222,10 +222,10 @@
       "host": "sakan.co",
       "ok": true,
       "status": 200,
-      "finalUrl": "https://sakan.co/ar/",
+      "finalUrl": "https://sakan.co/ar-kw/",
       "title": null,
       "error": null,
-      "checkedAt": "2026-11-23T17:53:55.781Z"
+      "checkedAt": "2026-11-30T18:56:18.821Z"
     },
     {
       "url": "https://wasalt.sa/",
@@ -238,7 +238,7 @@
       "finalUrl": "https://wasalt.sa/",
       "title": "Just a moment...",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:55.783Z"
+      "checkedAt": "2026-11-30T18:56:18.822Z"
     },
     {
       "url": "https://www.roshn.sa/",
@@ -251,7 +251,7 @@
       "finalUrl": "https://www.roshn.sa/",
       "title": null,
       "error": null,
-      "checkedAt": "2026-11-23T17:53:55.783Z"
+      "checkedAt": "2026-11-30T18:56:18.823Z"
     },
     {
       "url": "https://www.ejar.sa/",
@@ -264,7 +264,7 @@
       "finalUrl": "https://www.ejar.sa/",
       "title": "Attention Required! | Cloudflare",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:55.784Z"
+      "checkedAt": "2026-11-30T18:56:18.823Z"
     },
     {
       "url": "https://www.expatriates.com/",
@@ -277,7 +277,7 @@
       "finalUrl": "https://www.expatriates.com/",
       "title": "Attention Required! | Cloudflare",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:56.923Z"
+      "checkedAt": "2026-11-30T18:56:19.819Z"
     },
     {
       "url": "https://haraj.com.sa/",
@@ -290,7 +290,7 @@
       "finalUrl": "https://haraj.com.sa/",
       "title": "موقع حراج",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:56.924Z"
+      "checkedAt": "2026-11-30T18:56:19.820Z"
     },
     {
       "url": "https://sa.opensooq.com/",
@@ -303,7 +303,7 @@
       "finalUrl": "https://sa.opensooq.com/ar",
       "title": "إعلانات السعودية: سيارات، عقارات، وظائف وخدمات | السوق المفتوح",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:56.925Z"
+      "checkedAt": "2026-11-30T18:56:19.821Z"
     },
     {
       "url": "https://sakani.sa/",
@@ -316,7 +316,7 @@
       "finalUrl": "https://sakani.sa/",
       "title": "Just a moment...",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:56.925Z"
+      "checkedAt": "2026-11-30T18:56:19.822Z"
     },
     {
       "url": "https://www.bunyan.com.qa/",
@@ -329,7 +329,7 @@
       "finalUrl": "https://www.bunyan.com.qa/",
       "title": "Bot Verification",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:57.976Z"
+      "checkedAt": "2026-11-30T18:56:20.919Z"
     },
     {
       "url": "https://www.propertyfinder.qa/",
@@ -342,7 +342,7 @@
       "finalUrl": "https://www.propertyfinder.qa/",
       "title": "Property Finder QA | Buy and Rent Real Estate in Qatar",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:57.977Z"
+      "checkedAt": "2026-11-30T18:56:20.920Z"
     },
     {
       "url": "https://www.saakin.qa/",
@@ -355,7 +355,7 @@
       "finalUrl": "https://www.saakin.qa/",
       "title": "ERROR: The request could not be satisfied",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:57.978Z"
+      "checkedAt": "2026-11-30T18:56:20.921Z"
     },
     {
       "url": "https://www.expatriates.com/",
@@ -368,7 +368,7 @@
       "finalUrl": "https://www.expatriates.com/",
       "title": "Attention Required! | Cloudflare",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:57.978Z"
+      "checkedAt": "2026-11-30T18:56:20.921Z"
     },
     {
       "url": "https://mzadqatar.com/",
@@ -381,7 +381,7 @@
       "finalUrl": "https://mzadqatar.com/",
       "title": null,
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:53:59.719Z"
+      "checkedAt": "2026-11-30T18:56:22.427Z"
     },
     {
       "url": "https://qa.opensooq.com/",
@@ -394,7 +394,7 @@
       "finalUrl": "https://qa.opensooq.com/ar",
       "title": "إعلانات قطر: سيارات، عقارات، وظائف وخدمات | السوق المفتوح",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:59.719Z"
+      "checkedAt": "2026-11-30T18:56:22.428Z"
     },
     {
       "url": "https://www.qatarliving.com/",
@@ -407,7 +407,7 @@
       "finalUrl": "https://www.qatarliving.com/en",
       "title": "Qatar Living | Property, Cars, Jobs, Classifieds &amp; News",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:59.720Z"
+      "checkedAt": "2026-11-30T18:56:22.429Z"
     },
     {
       "url": "https://www.bayut.com.kw/",
@@ -420,7 +420,7 @@
       "finalUrl": "https://www.bayut.com.kw/",
       "title": "ابحث عن عقارات للبيع و للايجار في الكويت | بيوت الكويت",
       "error": null,
-      "checkedAt": "2026-11-23T17:53:59.720Z"
+      "checkedAt": "2026-11-30T18:56:22.429Z"
     },
     {
       "url": "https://dallal.com.kw/",
@@ -433,7 +433,7 @@
       "finalUrl": "https://dallal.com.kw/",
       "title": "Dallal — Kuwait Real Estate App &amp; Website | Buy, Rent, Sell",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:00.712Z"
+      "checkedAt": "2026-11-30T18:56:23.579Z"
     },
     {
       "url": "https://sakan.co/",
@@ -443,10 +443,10 @@
       "host": "sakan.co",
       "ok": true,
       "status": 200,
-      "finalUrl": "https://sakan.co/ar/",
+      "finalUrl": "https://sakan.co/ar-kw/",
       "title": null,
       "error": null,
-      "checkedAt": "2026-11-23T17:54:00.713Z"
+      "checkedAt": "2026-11-30T18:56:23.580Z"
     },
     {
       "url": "https://www.q84sale.com/en/property",
@@ -459,7 +459,7 @@
       "finalUrl": "https://www.q84sale.com/en/property",
       "title": "ERROR: The request could not be satisfied",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:54:00.713Z"
+      "checkedAt": "2026-11-30T18:56:23.581Z"
     },
     {
       "url": "https://www.dubizzle.com.kw/",
@@ -472,7 +472,7 @@
       "finalUrl": "https://www.dubizzle.com.kw/",
       "title": null,
       "error": "HTTP 401",
-      "checkedAt": "2026-11-23T17:54:00.714Z"
+      "checkedAt": "2026-11-30T18:56:23.581Z"
     },
     {
       "url": "https://www.expatriates.com/",
@@ -485,7 +485,7 @@
       "finalUrl": "https://www.expatriates.com/",
       "title": "Attention Required! | Cloudflare",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:54:02.141Z"
+      "checkedAt": "2026-11-30T18:56:24.576Z"
     },
     {
       "url": "https://kw.opensooq.com/en/real-estate",
@@ -498,7 +498,7 @@
       "finalUrl": "https://kw.opensooq.com/en/real-estate",
       "title": "Real Estate in Kuwait : Apartments : Villa : Shops and Projects : Best Prices | OpenSooq",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:02.141Z"
+      "checkedAt": "2026-11-30T18:56:24.577Z"
     },
     {
       "url": "https://www.bayut.bh/en/",
@@ -511,7 +511,7 @@
       "finalUrl": "https://www.bayut.bh/en/",
       "title": "Properties for Sale and to Rent in Bahrain | Bayut Bahrain",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:02.142Z"
+      "checkedAt": "2026-11-30T18:56:24.577Z"
     },
     {
       "url": "https://findbahrain.com/",
@@ -524,7 +524,7 @@
       "finalUrl": "https://findbahrain.com/",
       "title": "FIND BAHRAIN | Find Your Dream Property in Bahrain",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:02.142Z"
+      "checkedAt": "2026-11-30T18:56:24.578Z"
     },
     {
       "url": "https://homesbahrain.com/",
@@ -537,7 +537,7 @@
       "finalUrl": "https://homesbahrain.com/",
       "title": "Properties for Rent &amp; Sale in Bahrain | Homes Bahrain",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:03.099Z"
+      "checkedAt": "2026-11-30T18:56:25.242Z"
     },
     {
       "url": "https://www.propertyfinder.bh/",
@@ -550,7 +550,7 @@
       "finalUrl": "https://www.propertyfinder.bh/",
       "title": "Property Finder BH | Buy and Rent Real Estate in Bahrain",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:03.100Z"
+      "checkedAt": "2026-11-30T18:56:25.243Z"
     },
     {
       "url": "https://www.weetas.com/",
@@ -563,7 +563,7 @@
       "finalUrl": "https://www.weetas.com/",
       "title": "Weetas - #1 Real Estate Company in Bahrain",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:03.100Z"
+      "checkedAt": "2026-11-30T18:56:25.244Z"
     },
     {
       "url": "https://www.dubizzle.com.bh/en/",
@@ -576,7 +576,7 @@
       "finalUrl": "https://www.dubizzle.com.bh/en/",
       "title": null,
       "error": "HTTP 401",
-      "checkedAt": "2026-11-23T17:54:03.101Z"
+      "checkedAt": "2026-11-30T18:56:25.244Z"
     },
     {
       "url": "https://www.expatriates.com/",
@@ -587,9 +587,9 @@
       "ok": false,
       "status": 403,
       "finalUrl": "https://www.expatriates.com/",
-      "title": "Just a moment...",
+      "title": "Attention Required! | Cloudflare",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:54:10.514Z"
+      "checkedAt": "2026-11-30T18:56:26.300Z"
     },
     {
       "url": "https://bh.opensooq.com/",
@@ -602,7 +602,7 @@
       "finalUrl": "https://bh.opensooq.com/ar",
       "title": "إعلانات البحرين: سيارات، عقارات، وظائف وخدمات | السوق المفتوح",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:10.515Z"
+      "checkedAt": "2026-11-30T18:56:26.300Z"
     },
     {
       "url": "https://www.savills.om/",
@@ -615,7 +615,7 @@
       "finalUrl": "https://www.savills.om/",
       "title": "ERROR: The request could not be satisfied",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:54:10.515Z"
+      "checkedAt": "2026-11-30T18:56:26.301Z"
     },
     {
       "url": "https://www.bayut.om/en/",
@@ -626,9 +626,9 @@
       "ok": true,
       "status": 200,
       "finalUrl": "https://www.bayut.om/en/",
-      "title": "Properties for Sale and to Rent in Oman | Bayut.om",
+      "title": "Properties for Sale and Rent in Oman | Bayut Oman",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:10.516Z"
+      "checkedAt": "2026-11-30T18:56:26.302Z"
     },
     {
       "url": "https://www.mawa.om/en",
@@ -641,7 +641,7 @@
       "finalUrl": "https://www.mawa.om/en",
       "title": "Leading Real Estate Platform In Oman | Real Estate | Mawa",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:11.351Z"
+      "checkedAt": "2026-11-30T18:56:27.319Z"
     },
     {
       "url": "https://omanreal.com/",
@@ -654,7 +654,7 @@
       "finalUrl": "https://omanreal.com/",
       "title": "Real Estate in Oman — Buy, Rent &amp; Sell Property | Oman Real",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:11.352Z"
+      "checkedAt": "2026-11-30T18:56:27.320Z"
     },
     {
       "url": "https://www.dubizzle.com.om/en/",
@@ -667,7 +667,7 @@
       "finalUrl": "https://www.dubizzle.com.om/en/",
       "title": null,
       "error": "HTTP 401",
-      "checkedAt": "2026-11-23T17:54:11.353Z"
+      "checkedAt": "2026-11-30T18:56:27.321Z"
     },
     {
       "url": "https://www.expatriates.com/",
@@ -678,9 +678,9 @@
       "ok": false,
       "status": 403,
       "finalUrl": "https://www.expatriates.com/",
-      "title": "Just a moment...",
+      "title": "Attention Required! | Cloudflare",
       "error": "HTTP 403",
-      "checkedAt": "2026-11-23T17:54:11.354Z"
+      "checkedAt": "2026-11-30T18:56:27.322Z"
     },
     {
       "url": "https://om.opensooq.com/",
@@ -693,22 +693,15 @@
       "finalUrl": "https://om.opensooq.com/ar",
       "title": "إعلانات عُمان: سيارات، عقارات، وظائف وخدمات | السوق المفتوح",
       "error": null,
-      "checkedAt": "2026-11-23T17:54:12.437Z"
+      "checkedAt": "2026-11-30T18:56:28.076Z"
     }
   ],
   "changesSinceLastRun": [
     {
       "type": "title",
-      "url": "https://www.emaar.com/en",
-      "name": "Emaar",
-      "country": "UAE",
-      "message": "Page title changed"
-    },
-    {
-      "type": "title",
-      "url": "https://dallal.com.kw/",
-      "name": "Dallal",
-      "country": "Kuwait",
+      "url": "https://www.bayut.om/en/",
+      "name": "Bayut",
+      "country": "Oman",
       "message": "Page title changed"
     }
   ]
